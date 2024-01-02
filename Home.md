@@ -1,6 +1,6 @@
 # Документация API сайтов СП
 
-Документация доступна на [GitHub](https://github.com/sp-worlds/api-docs/wiki/) и на [нашем сайте](https://sp-api-docs.netlify.app/).
+Документация доступна на [GitHub](https://github.com/sp-worlds/api-docs/wiki/).
 
 ## Вступление
 
